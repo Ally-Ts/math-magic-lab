@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "數學魔法學院",
+  "short_name": "數學魔法學院",
+  "description": "國小數學速算、分數小數與解題思考｜Math Magic Academy",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf9f0",
+  "theme_color": "#527eaf",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
